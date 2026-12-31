@@ -1,0 +1,3 @@
+pvpbooster 1
+file 26.3 10.5.0 1298133 84120e4af6f4979acc194cfa27bad41369b588baa985e144f205071e7e2ffc12 versions/pvpbooster-10.5.0-mc26.3.jar
+sign 4/ARVDKImP9zyF4uw1YgrtwtbirQEo6WTOywIZO+gAwmyqDxHUQEnrragnN0TUK2sT33frxMWQJ213VegsGvAg==
