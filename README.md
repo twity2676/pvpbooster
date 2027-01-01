@@ -1,4 +1,8 @@
-# PvPBooster
+<img src="banner.png" alt="Not Enough Lag">
+
+# Not Enough Lag
+
+(It was called PvPBooster before.)
 
 A Fabric mod for Minecraft 26.3 and 26.4.1 that gives you more fps, made for PvP.
 
