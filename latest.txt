@@ -1,5 +1,6 @@
 pvpbooster 1
+file 26.3 10.5.3 1307619 866c18920d766f20a3de21294b2c8a1007892f23f3d7579ab2b14bfbc6c2ea5e versions/pvpbooster-10.5.3-mc26.3.jar
 file 26.3 10.5.2 1306862 ddef7c0d28ca5eda1d93b45fd1df6dc4145d723b7fa5ce7e4ff6d26c16b2a046 versions/pvpbooster-10.5.2-mc26.3.jar
 file 26.3 10.5.1 1300739 f63a5695433adb70874dd7a6d5740f6cdb92e11ac3f2df22ad664529191bd932 versions/pvpbooster-10.5.1-mc26.3.jar
 file 26.3 10.5.0 1298133 84120e4af6f4979acc194cfa27bad41369b588baa985e144f205071e7e2ffc12 versions/pvpbooster-10.5.0-mc26.3.jar
-sign LhgGmJ2B006/o2aFbrgk5buq5L5i0sMtttoxDWKFA6FW9+bsQ7BBQ+DbPIuLQ9ymihQ2ky0qeBdjo8H8tk31CA==
+sign 9hHvSf1OU6BE6FDPKQTpmXXX+t5PFHVN7/X6k0N/QyRGTWAdO0L8OV6i0+8xaSkkwxvDljfDwbPsTQET0S1gBQ==
