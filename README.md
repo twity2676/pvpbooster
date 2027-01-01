@@ -1,10 +1,10 @@
 # PvPBooster
 
-A Fabric mod for Minecraft 26.3 that gives you more fps, made for PvP.
+A Fabric mod for Minecraft 26.3 and 26.4.1 that gives you more fps, made for PvP.
 
 ## Install
 
-1. Download the newest file from the [versions](versions) folder.
+1. Download the newest file for your Minecraft version from the [versions](versions) folder: `mc26.3` or `mc26.4.1` at the end of its name.
 2. Put it into your `mods` folder, next to [Fabric API](https://modrinth.com/mod/fabric-api).
 3. Start Minecraft. Numpad Enter opens the menu.
 
