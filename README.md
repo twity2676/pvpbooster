@@ -2,9 +2,9 @@
 
 # Not Enough Lag
 
-(It was called PvPBooster before.)
+Playing Minecraft, but without the lag. (It was called PvPBooster before.)
 
-A Fabric mod for Minecraft 26.3 and 26.4.1 that gives you more fps, made for PvP.
+A Fabric mod for Minecraft 26.3 and 26.4.1 that gives you more fps, for every kind of Minecraft.
 
 ## Install
 
